@@ -31,4 +31,4 @@ cp target/release/lgtm /usr/local/bin/lgtm
 ---
 
 ---
-[[Back to Table of Contents|Home]]
+[Back to Table of Contents](Home)

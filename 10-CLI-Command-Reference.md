@@ -24,4 +24,4 @@ Global options: `-r/--repo <path>`, `-p/--agent-pane <id>`, `--agent-sink <kind>
 ---
 
 ---
-[[Back to Table of Contents|Home]]
+[Back to Table of Contents](Home)

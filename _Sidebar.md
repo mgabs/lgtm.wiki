@@ -1,15 +1,15 @@
 ### [LGTM Documentation](Home)
 
-- [[Home / Table of Contents|Home]]
-- [[1. Purpose & Philosophy|01-Purpose-and-Philosophy]]
-- [[2. Installation & Setup|02-Installation-and-Setup]]
-- [[3. Interactive TUI Guide|03-Interactive-TUI-Guide]]
-- [[4. Deep Static Analysis|04-Deep-Static-Analysis]]
-- [[5. Git Range Diffing|05-Git-Range-Diffing]]
-- [[6. MCP Server|06-Model-Context-Protocol-MCP]]
-- [[7. Headless CI Gates|07-Headless-CI-and-Security-Gates]]
-- [[8. Ex-Commands Dictionary|08-Ex-Commands-Dictionary]]
-- [[9. Configuration Reference|09-Configuration-Reference]]
-- [[10. CLI Reference|10-CLI-Command-Reference]]
-- [[11. Guardrails & Tooling|11-Guardrails-and-Tooling]]
-- [[12. Architecture & Modules|12-Architecture-and-Contributing]]
+- [Home / Table of Contents](Home)
+- [1. Purpose & Philosophy](01-Purpose-and-Philosophy)
+- [2. Installation & Setup](02-Installation-and-Setup)
+- [3. Interactive TUI Guide](03-Interactive-TUI-Guide)
+- [4. Deep Static Analysis](04-Deep-Static-Analysis)
+- [5. Git Range Diffing](05-Git-Range-Diffing)
+- [6. MCP Server](06-Model-Context-Protocol-MCP)
+- [7. Headless CI Gates](07-Headless-CI-and-Security-Gates)
+- [8. Ex-Commands Dictionary](08-Ex-Commands-Dictionary)
+- [9. Configuration Reference](09-Configuration-Reference)
+- [10. CLI Reference](10-CLI-Command-Reference)
+- [11. Guardrails & Tooling](11-Guardrails-and-Tooling)
+- [12. Architecture & Modules](12-Architecture-and-Contributing)

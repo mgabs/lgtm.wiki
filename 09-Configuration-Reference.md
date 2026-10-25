@@ -35,4 +35,4 @@ path = ".lgtm-baseline.json"
 ```
 
 ---
-[[Back to Table of Contents|Home]]
+[Back to Table of Contents](Home)

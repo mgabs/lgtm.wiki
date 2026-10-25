@@ -85,4 +85,4 @@ Agents can discover and subscribe to real-time review resources via standard MCP
 ---
 
 ---
-[[Back to Table of Contents|Home]]
+[Back to Table of Contents](Home)

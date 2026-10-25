@@ -35,4 +35,4 @@ See [CONTRIBUTING.md](../CONTRIBUTING.md).
 - **License**: MIT
 
 ---
-[[Back to Table of Contents|Home]]
+[Back to Table of Contents](Home)

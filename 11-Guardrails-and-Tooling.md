@@ -54,4 +54,4 @@ automation coverage, verified coverage, and pass rate.
 ---
 
 ---
-[[Back to Table of Contents|Home]]
+[Back to Table of Contents](Home)

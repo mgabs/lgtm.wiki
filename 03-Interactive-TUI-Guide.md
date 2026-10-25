@@ -131,4 +131,4 @@ Once you have staged your verified hunks (`s` / `S`), press **`C`** (or type **`
 ---
 
 ---
-[[Back to Table of Contents|Home]]
+[Back to Table of Contents](Home)

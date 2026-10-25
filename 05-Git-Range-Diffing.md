@@ -33,4 +33,4 @@ Type `:` in diff view to change comparison targets dynamically:
 ---
 
 ---
-[[Back to Table of Contents|Home]]
+[Back to Table of Contents](Home)

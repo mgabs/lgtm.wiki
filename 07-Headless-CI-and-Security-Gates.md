@@ -197,4 +197,4 @@ Speed: `:prs`, `:checks` and `:threads` run in the background (the status line s
 Errors name the fix: missing `az`, missing extension, or not logged in. The organization and project come from the git remote (`--detect true`). Unverified against a live Azure DevOps project.
 
 ---
-[[Back to Table of Contents|Home]]
+[Back to Table of Contents](Home)
