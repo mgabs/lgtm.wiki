@@ -11,10 +11,10 @@ Welcome to the official documentation for **lgtm**. Browse the sections below:
 
 1. **[Purpose & Architectural Philosophy](01-Purpose-and-Philosophy)**
 
-- Core philosophy: human in the loop, zero trust towards AI hallucinations, instant keyboard speed.
+   - Core philosophy: human in the loop, zero trust towards AI hallucinations, instant keyboard speed.
 
 2. **[Installation & Setup](02-Installation-and-Setup)**
-- Homebrew tap, binary downloads, building from source with Cargo.
+   - Homebrew tap, binary downloads, building from source with Cargo.
 
 3. **[Interactive TUI User Guide](03-Interactive-TUI-Guide)**
    - Motions & navigation (`hjkl`), hunk & line staging (`s/u/x/V`), syntax-aware AST folding (`zf/zo`), inline directives (`c`), and commit forge (`C`).
