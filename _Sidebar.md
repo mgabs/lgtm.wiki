@@ -1,19 +1,15 @@
 ### [LGTM Documentation](Home)
 
-- [1. Purpose & Philosophy](Home#1-purpose--architectural-philosophy)
-- [2. Installation & Setup](Home#2-installation--setup)
-- [3. Interactive TUI Guide](Home#3-interactive-tui-user-guide)
-  - [Motions & Navigation](Home#motions--navigation)
-  - [Hunk & Line Staging](Home#interactive-hunk--visual-line-staging)
-  - [AST & Hunk Folding](Home#syntax-aware-ast--hunk-folding)
-  - [Directives & Steering](Home#inline-directives--ai-agent-steering)
-  - [Interactive Commit Forge](Home#interactive-commit-forge)
-- [4. Deep Static Analysis](Home#4-deep-static-analysis--guardrails)
-- [5. Git Range Diffing](Home#5-git-range--revision-diffing)
-- [6. MCP Server](Home#6-model-context-protocol-mcp-server)
-- [7. Headless CI Gates](Home#7-headless-ci--security-gates)
-- [8. Ex-Commands Dictionary](Home#8-ex-commands-dictionary-cmds)
-- [9. Configuration (`.lgtm.toml`)](Home#9-configuration-reference-lgtmtoml)
-- [10. CLI Reference](Home#10-cli-command-reference)
-- [11. PR Completion Pipeline](Home#11-pr-completion-pipeline-reference)
-- [12. BDD Acceptance](Home#12-bdd-acceptance-testing)
+- [[Home / Table of Contents|Home]]
+- [[1. Purpose & Philosophy|01-Purpose-and-Philosophy]]
+- [[2. Installation & Setup|02-Installation-and-Setup]]
+- [[3. Interactive TUI Guide|03-Interactive-TUI-Guide]]
+- [[4. Deep Static Analysis|04-Deep-Static-Analysis]]
+- [[5. Git Range Diffing|05-Git-Range-Diffing]]
+- [[6. MCP Server|06-Model-Context-Protocol-MCP]]
+- [[7. Headless CI Gates|07-Headless-CI-and-Security-Gates]]
+- [[8. Ex-Commands Dictionary|08-Ex-Commands-Dictionary]]
+- [[9. Configuration Reference|09-Configuration-Reference]]
+- [[10. CLI Reference|10-CLI-Command-Reference]]
+- [[11. Guardrails & Tooling|11-Guardrails-and-Tooling]]
+- [[12. Architecture & Modules|12-Architecture-and-Contributing]]
